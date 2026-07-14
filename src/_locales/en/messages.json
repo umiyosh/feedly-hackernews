@@ -1,0 +1,98 @@
+{
+    "extensionName": {
+        "message": "Feedly Hacker News"
+    },
+    "extensionDescription": {
+        "message": "See Hacker News activity and discussions alongside articles in Feedly."
+    },
+    "actionTitle": {
+        "message": "Open Feedly Hacker News settings"
+    },
+    "optionsPageTitle": {
+        "message": "Feedly Hacker News — Settings"
+    },
+    "productLabel": {
+        "message": "Feedly extension"
+    },
+    "pageLead": {
+        "message": "Discover articles worth reading and the conversations around them, without leaving Feedly."
+    },
+    "displaySettings": {
+        "message": "Display settings"
+    },
+    "hackerNewsTitle": {
+        "message": "Hacker News"
+    },
+    "hackerNewsDescription": {
+        "message": "Show the Hacker News score and a link to the discussion alongside Feedly articles."
+    },
+    "badgeName": {
+        "message": "Hacker News badge"
+    },
+    "reloadHint": {
+        "message": "Reload any open Feedly tabs to apply this change."
+    },
+    "toggleAriaLabel": {
+        "message": "Show Hacker News badges"
+    },
+    "scoreTonesName": {
+        "message": "Score-based emphasis"
+    },
+    "scoreTonesDescription": {
+        "message": "Fade lower scores and emphasize scores of 500 or more."
+    },
+    "scoreTonesToggleAriaLabel": {
+        "message": "Use score-based badge emphasis"
+    },
+    "onLabel": {
+        "message": "ON"
+    },
+    "offLabel": {
+        "message": "OFF"
+    },
+    "loadingStatus": {
+        "message": "Loading settings…"
+    },
+    "savingStatus": {
+        "message": "Saving…"
+    },
+    "savedStatus": {
+        "message": "Settings saved."
+    },
+    "aboutTitle": {
+        "message": "About this extension"
+    },
+    "aboutText": {
+        "message": "Feedly Hacker News adds Hacker News activity near each article without changing the article itself or how Feedly works. Your preference is stored with Chrome Sync."
+    },
+    "versionLabel": {
+        "message": "Version $VERSION$",
+        "placeholders": {
+            "version": {
+                "content": "$1"
+            }
+        }
+    },
+    "repositoryLinkLabel": {
+        "message": "GitHub"
+    },
+    "loadingBadgeLabel": {
+        "message": "– pts"
+    },
+    "scoreLabel": {
+        "message": "$SCORE$ pts",
+        "placeholders": {
+            "score": {
+                "content": "$1"
+            }
+        }
+    },
+    "badgeTooltip": {
+        "message": "Hacker News: $SCORE$ points",
+        "placeholders": {
+            "score": {
+                "content": "$1"
+            }
+        }
+    }
+}

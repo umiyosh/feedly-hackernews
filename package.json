@@ -1,0 +1,57 @@
+{
+    "name": "feedly-hackernews",
+    "version": "0.1.0",
+    "packageManager": "pnpm@11.10.0",
+    "description": "See Hacker News activity and discussions alongside articles in Feedly.",
+    "scripts": {
+        "build": "node bin/build.mjs && webpack",
+        "watch": "node bin/build.mjs && webpack --watch",
+        "dist": "pnpm run build && node bin/dist.mjs",
+        "lint": "eslint src bin scripts tests webpack.config.js vitest.config.mjs eslint.config.mjs",
+        "fmt": "prettier --write \"{src,bin,scripts,tests}/**/*.{js,mjs,ts,tsx,json,html}\" \".github/**/*.{yml,yaml}\" \"*.{cjs,js,mjs,json}\"",
+        "fmt-check": "prettier --check \"{src,bin,scripts,tests}/**/*.{js,mjs,ts,tsx,json,html}\" \".github/**/*.{yml,yaml}\" \"*.{cjs,js,mjs,json}\"",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:coverage": "vitest run --coverage",
+        "typecheck": "tsc --noEmit",
+        "quality:check": "node scripts/quality-gate.mjs",
+        "quality:update-baseline": "node scripts/quality-gate.mjs --update-baseline",
+        "quality:test": "node --test scripts/*.test.mjs",
+        "quality:ts": "knip --reporter compact --no-exit-code"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/umiyosh/feedly-hackernews.git"
+    },
+    "license": "MIT",
+    "homepage": "https://github.com/umiyosh/feedly-hackernews#readme",
+    "engines": {
+        "node": ">=22.13"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.39.5",
+        "@types/chrome": "^0.0.269",
+        "@types/react": "^17.0.93",
+        "@types/react-dom": "^17.0.26",
+        "@types/styled-components": "^5.1.36",
+        "@vitest/coverage-v8": "^1.6.1",
+        "eslint": "^9.39.5",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-react": "^7.37.5",
+        "globals": "^17.7.0",
+        "jsdom": "^24.1.3",
+        "knip": "^6.26.0",
+        "prettier": "^3.6.2",
+        "ts-loader": "^9.6.2",
+        "typescript": "^5.9.2",
+        "typescript-eslint": "^8.63.0",
+        "vitest": "^1.6.1",
+        "webpack": "^5.108.4",
+        "webpack-cli": "^7.2.1"
+    },
+    "dependencies": {
+        "react": "^17.0.1",
+        "react-dom": "^17.0.1",
+        "styled-components": "^5.2.1"
+    }
+}

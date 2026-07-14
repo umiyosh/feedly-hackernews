@@ -1,0 +1,8 @@
+.DS_Store
+/.gemini-clipboard/
+/.wt/
+/build/
+/coverage/
+/dist/
+/node_modules/
+notes.txt

@@ -1,0 +1,5 @@
+{
+    "version": 1,
+    "policy": "Every current quality violation is a repayment target. The baseline exists to prevent increases and track reductions.",
+    "issues": []
+}
