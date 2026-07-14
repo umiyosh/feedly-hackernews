@@ -6,7 +6,7 @@ This document is the source of truth for the initial English Chrome Web Store li
 
 - Name: `Feedly Hacker News`
 - Summary: `See Hacker News activity and discussions alongside articles in Feedly.`
-- Category: `Productivity`
+- Category: `Workflow & Planning`
 - Language: `English`
 - Homepage: <https://github.com/umiyosh/feedly-hackernews>
 - Support: <https://github.com/umiyosh/feedly-hackernews/issues>
