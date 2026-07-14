@@ -66,16 +66,21 @@ Then load the unpacked extension in Chrome and verify the behavior affected by t
 
 ## Create distribution artifacts
 
-Build the unpacked and ZIP distributions:
+Build the Chrome Web Store package:
 
 ```bash
-make dist
+make package
 ```
+
+`make dist` is kept as an equivalent lower-level target.
 
 This creates:
 
 - `dist/unpacked/`: an unpacked Chrome extension.
 - `dist/feedly-hackernews_<version>.zip`: the Chrome Web Store upload archive.
+
+Before uploading, confirm that `manifest.json` is at the ZIP root and that
+`dist/unpacked/` can be loaded from `chrome://extensions/`.
 
 ## Localization
 
