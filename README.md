@@ -2,7 +2,7 @@
 
 **See Hacker News activity and discussions alongside articles in Feedly.**
 
-[![CI](https://github.com/umiyosh/feedly-hackernews/actions/workflows/ci.yml/badge.svg)](https://github.com/umiyosh/feedly-hackernews/actions/workflows/ci.yml)
+[![CI](https://github.com/umiyosh/feedly-hackernews/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/umiyosh/feedly-hackernews/actions/workflows/ci.yml?query=branch%3Amaster)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4.svg)](./src/manifest.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6.svg)](./tsconfig.json)
