@@ -22,6 +22,9 @@ build: $(NODE_MODULES_STAMP) ## Build the unpacked extension into build/
 dist: $(NODE_MODULES_STAMP) ## Build unpacked and ZIP distributions into dist/
 	pnpm run dist
 
+.PHONY: package
+package: dist ## Build the Chrome Web Store upload package
+
 ##@ Quality
 
 .PHONY: lint
