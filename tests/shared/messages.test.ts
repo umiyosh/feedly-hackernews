@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { isHnSummariesPayload, isHnSummary, isRecord } from '../../src/js/messages';
+import { isHnSummariesPayload, isHnSummary, isRecord } from '../../src/extension/messages';
 
 describe('runtime message guards', () => {
     it('recognizes records and rejects null or primitive values', () => {

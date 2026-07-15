@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { startFeedlyEntryObserver } from '../../src/js/feedlyEntryObserver';
+import { startFeedlyEntryObserver } from '../../src/extension/feedlyEntryObserver';
 
 afterEach(() => {
     document.body.innerHTML = '';

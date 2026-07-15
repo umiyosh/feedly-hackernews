@@ -6,10 +6,10 @@ The extension is written in strict TypeScript. Webpack bundles the content scrip
 
 ## Key Components
 
-- `src/js/content.ts`: Observes Feedly entries and renders Hacker News badges.
-- `src/js/background.ts`: Handles Hacker News requests and session caching.
-- `src/js/options.tsx`: Renders the React settings page.
-- `src/js/HackerNewsApi.ts`: Queries the Algolia Hacker News Search API.
+- `src/extension/content.ts`: Observes Feedly entries and renders Hacker News badges.
+- `src/extension/background.ts`: Handles Hacker News requests and session caching.
+- `src/extension/options.tsx`: Renders the React settings page.
+- `src/extension/HackerNewsApi.ts`: Queries the Algolia Hacker News Search API.
 
 ## Development
 

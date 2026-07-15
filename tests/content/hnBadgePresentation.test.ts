@@ -3,7 +3,7 @@ import {
     buildHnBadgePresentation,
     getHnScoreTone,
     hasPositiveHnScore,
-} from '../../src/js/hnBadgePresentation';
+} from '../../src/extension/hnBadgePresentation';
 
 afterEach(() => {
     vi.unstubAllGlobals();

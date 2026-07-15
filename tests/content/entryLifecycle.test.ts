@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { processEntryRender, shouldSkipEntryRender } from '../../src/js/entryLifecycle';
+import { processEntryRender, shouldSkipEntryRender } from '../../src/extension/entryLifecycle';
 
 beforeEach(() => {
     vi.spyOn(console, 'warn').mockImplementation(() => {});

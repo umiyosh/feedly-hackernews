@@ -3,9 +3,9 @@ const path = require('path');
 module.exports = {
     mode: 'production',
     entry: {
-        background: './src/js/background.ts',
-        options: './src/js/options.tsx',
-        content: './src/js/content.ts',
+        background: './src/extension/background.ts',
+        options: './src/extension/options.tsx',
+        content: './src/extension/content.ts',
     },
     module: {
         rules: [

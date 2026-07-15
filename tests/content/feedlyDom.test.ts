@@ -4,7 +4,7 @@ import {
     getEntryUrl,
     getEntryViewKey,
     getViewContainer,
-} from '../../src/js/feedlyDom';
+} from '../../src/extension/feedlyDom';
 
 describe('Feedly DOM adapters', () => {
     it.each([

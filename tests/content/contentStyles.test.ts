@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildContentStyles } from '../../src/js/contentStyles';
+import { buildContentStyles } from '../../src/extension/contentStyles';
 
 describe('buildContentStyles', () => {
     it('includes only Hacker News badge styles in a compact stylesheet', () => {
