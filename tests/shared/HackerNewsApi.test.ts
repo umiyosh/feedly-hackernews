@@ -5,7 +5,7 @@ import {
     fetchHnSummary,
     normalizeHnResponse,
     requestHnSummaries,
-} from '../../src/js/HackerNewsApi';
+} from '../../src/extension/HackerNewsApi';
 
 afterEach(() => {
     vi.restoreAllMocks();

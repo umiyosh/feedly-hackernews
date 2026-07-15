@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi, type Mock } from 'vitest';
-import { createBackgroundHandlers } from '../../src/js/backgroundHandlers';
-import type { HnSummary } from '../../src/js/messages';
-import type { AsyncCache } from '../../src/js/sessionCache';
+import { createBackgroundHandlers } from '../../src/extension/backgroundHandlers';
+import type { HnSummary } from '../../src/extension/messages';
+import type { AsyncCache } from '../../src/extension/sessionCache';
 
 interface TestCache<Value> extends AsyncCache<Value> {
     get: Mock<[string], Promise<Value | undefined>>;

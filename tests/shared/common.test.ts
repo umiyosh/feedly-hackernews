@@ -6,7 +6,7 @@ import {
     needsToNotify,
     sendMessage,
     setSynced,
-} from '../../src/js/common';
+} from '../../src/extension/common';
 
 afterEach(() => {
     vi.restoreAllMocks();

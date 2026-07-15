@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createHnSummaryClient } from '../../src/js/hnSummaryClient';
-import type { HnSummary } from '../../src/js/messages';
+import { createHnSummaryClient } from '../../src/extension/hnSummaryClient';
+import type { HnSummary } from '../../src/extension/messages';
 
 afterEach(() => {
     vi.useRealTimers();

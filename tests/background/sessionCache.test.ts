@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { createSessionCache, type SessionStorageArea } from '../../src/js/sessionCache';
+import { createSessionCache, type SessionStorageArea } from '../../src/extension/sessionCache';
 
 interface CountValue {
     count?: number;

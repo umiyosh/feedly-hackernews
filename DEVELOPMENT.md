@@ -84,7 +84,7 @@ Before uploading, confirm that `manifest.json` is at the ZIP root and that
 
 ## Localization
 
-English is the default locale. User-facing strings live in `src/_locales/en/messages.json` and are accessed from TypeScript through the typed helper in `src/js/i18n.ts`.
+English is the default locale. User-facing strings live in `src/_locales/en/messages.json` and are accessed from TypeScript through the typed helper in `src/extension/i18n.ts`.
 
 To add a language:
 
@@ -97,8 +97,12 @@ Manifest strings use Chrome's `__MSG_<key>__` placeholders. Options-page strings
 ## Project structure
 
 - `src/_locales/`: Chrome localization catalogs.
-- `src/js/background.ts`: Chrome messaging and Hacker News requests.
-- `src/js/content.ts`: Feedly DOM observation and badge rendering.
-- `src/js/options.tsx`: Settings-page entry point.
+- `src/extension/background.ts`: Chrome messaging and Hacker News requests.
+- `src/extension/content.ts`: Feedly DOM observation and badge rendering.
+- `src/extension/options.tsx`: Settings-page entry point.
 - `tests/`: Vitest regression tests.
 - `bin/`: Build and distribution scripts.
+
+The TypeScript source directory is named for its extension-domain responsibility rather than
+its implementation language. Webpack still emits compiled JavaScript to `build/js/`, matching
+the stable runtime paths referenced by `manifest.json` and `options.html`.

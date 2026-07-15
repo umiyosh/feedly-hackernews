@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { messageKeys, translate } from '../../src/js/i18n';
+import { messageKeys, translate } from '../../src/extension/i18n';
 
 afterEach(() => {
     vi.unstubAllGlobals();

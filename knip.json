@@ -1,16 +1,16 @@
 {
     "$schema": "https://unpkg.com/knip@6/schema.json",
     "entry": [
-        "src/js/background.ts",
-        "src/js/content.ts",
-        "src/js/options.tsx",
+        "src/extension/background.ts",
+        "src/extension/content.ts",
+        "src/extension/options.tsx",
         "bin/*.mjs",
         "tests/**/*.test.ts",
         "webpack.config.js",
         "vitest.config.mjs"
     ],
     "project": [
-        "src/js/**/*.{ts,tsx}",
+        "src/extension/**/*.{ts,tsx}",
         "bin/*.mjs",
         "scripts/*.mjs",
         "tests/**/*.ts",

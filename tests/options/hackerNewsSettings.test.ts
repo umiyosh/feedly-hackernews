@@ -1,5 +1,8 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { loadHackerNewsSettings, saveHackerNewsSettings } from '../../src/js/hackerNewsSettings';
+import {
+    loadHackerNewsSettings,
+    saveHackerNewsSettings,
+} from '../../src/extension/hackerNewsSettings';
 
 afterEach(() => {
     vi.unstubAllGlobals();
