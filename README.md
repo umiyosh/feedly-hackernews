@@ -20,6 +20,23 @@ Feedly Hacker News helps you spot articles that are gaining attention on Hacker 
 - Lets you turn badges and score-based emphasis on or off from the extension settings.
 - Leaves article titles, content, and existing Feedly interactions unchanged.
 
+## Install
+
+### Chrome Web Store (recommended)
+
+1. Open [Feedly Hacker News in the Chrome Web Store](https://chromewebstore.google.com/detail/feedly-hacker-news/bpfnhgajcnlaohgbggboklffhfekjffe).
+2. Select **Add to Chrome**, then confirm **Add extension**.
+3. Open or reload [Feedly](https://feedly.com/) to start seeing Hacker News score badges.
+
+### Manual installation
+
+1. Download `feedly-hackernews_<version>.zip` from [GitHub Releases](https://github.com/umiyosh/feedly-hackernews/releases) and extract it.
+2. Open `chrome://extensions` in Chrome.
+3. Enable **Developer mode**.
+4. Select **Load unpacked** and choose the extracted directory containing `manifest.json`.
+
+Chrome cannot load the ZIP file directly; select its extracted directory instead.
+
 ## Using the extension
 
 Open a Feedly collection or subscription as usual. When an article has activity on Hacker News, a badge appears beside it with the highest matching score. Select the badge to open the Hacker News discussion.
